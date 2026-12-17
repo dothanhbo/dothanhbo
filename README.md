@@ -1,13 +1,23 @@
 ## About me
 - 📍 Based in Hanoi, Vietnam
 - 🎓 Software Engineering graduate from FPT University (2024), now doing an MBA at National Economics University (NEU)
-- 💼 Ex .NET backend developer, now heading toward finance & business analysis
+- 💼 Ex .NET backend developer, now heading toward finance & client relations
 - 📈 Vibe coder · Investor · Employee
 - 👀 I'm interested in coding, investing, cooking, gaming and everything.
 - 💞️ I don't have a quote, still breathing makes me stronger everyday.
 - 🌐 [dothanhbo.com](https://dothanhbo.com) · [LinkedIn](https://www.linkedin.com/in/dothanhbo/) · dothanhbo.forwork@gmail.com
 
-## ~~Tech Stack~~
+<br/>
+
+<div align="center">
+  <h1>F*ck the tech stack. I have</h1>
+  <img src="https://cdn.simpleicons.org/claude/D97757" width="180" alt="Claude"/>
+  <h1>Claude.</h1>
+</div>
+
+<br/>
+
+## ...but okay, here's what I've actually used
 ### Programming Languages:
  ![Python](https://img.shields.io/badge/python-%23323330.svg?style=for-the-badge&logo=python&logoColor=white)
  ![C#](https://img.shields.io/badge/c%23-%23323330.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
@@ -53,16 +63,6 @@
 ### Version Control
  ![Git](https://img.shields.io/badge/git-%23323330.svg?style=for-the-badge&logo=git&logoColor=white)
  ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-<br/>
-
-<div align="center">
-  <h1>Fc*k the tech stack. I have</h1>
-  <img src="https://cdn.simpleicons.org/claude/D97757" width="180" alt="Claude"/>
-  <h1>Claude.</h1>
-</div>
-
-<br/>
 
 ## <img src="https://media0.giphy.com/media/cNZqrH5IzOG0xrlWks/giphy.gif?cid=ecf05e47map255q427en9uprqc1sb0unjq5k4fnqg5pmhhs4&rid=giphy.gif&ct=s" width="50px" height="50px"> About Some Stats
 <div align="center">
