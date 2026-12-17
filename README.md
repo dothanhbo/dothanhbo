@@ -2,9 +2,6 @@
 - 📍 Based in Hanoi, Vietnam
 - 🎓 Software Engineering graduate from FPT University (2024), now doing an MBA at National Economics University (NEU)
 - 💼 Ex .NET backend developer, now heading toward finance & client relations
-- 📈 Vibe coder · Investor · Employee
-- 👀 I'm interested in coding, investing, cooking, gaming and everything.
-- 💞️ I don't have a quote, still breathing makes me stronger everyday.
 - 🌐 [dothanhbo.com](https://dothanhbo.com) · [LinkedIn](https://www.linkedin.com/in/dothanhbo/) · dothanhbo.forwork@gmail.com
 
 <br/>
